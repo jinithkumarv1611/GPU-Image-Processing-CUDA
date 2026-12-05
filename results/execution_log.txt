@@ -1,0 +1,32 @@
+
+GPU Accelerated Image Processing Pipeline using CUDA
+
+Hardware:
+NVIDIA Tesla T4
+
+CUDA Version:
+13.0
+
+Input Image:
+4000 x 3000
+
+Operation:
+CUDA Grayscale Conversion
+
+
+Performance Comparison:
+
+CPU Execution Time:
+490.343 ms
+
+
+GPU Execution Time:
+336.212 ms
+
+
+Speedup:
+1.46x
+
+
+Output:
+output/grayscale.jpg
